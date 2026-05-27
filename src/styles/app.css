@@ -1,0 +1,98 @@
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.hero {
+  background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 60%, #3b82f6 100%);
+  color: white;
+  padding: 60px 40px;
+}
+
+.hero-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.hero .kicker {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.18);
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.hero h2 {
+  font-size: 38px;
+  margin: 0 0 10px;
+  line-height: 1.1;
+}
+
+.hero p {
+  font-size: 17px;
+  opacity: 0.9;
+  margin: 0;
+}
+
+.main-area {
+  flex: 1;
+  max-width: 1280px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 30px 30px 60px;
+  box-sizing: border-box;
+}
+
+.results-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 18px;
+}
+
+.results-head h3 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.muted {
+  color: #6b7280;
+  font-weight: 400;
+}
+
+.small {
+  font-size: 13px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 22px;
+}
+
+.no-results {
+  text-align: center;
+  padding: 60px 20px;
+  color: #6b7280;
+}
+
+.no-results h3 {
+  color: #111827;
+  margin: 0 0 8px;
+}
+
+@media (max-width: 700px) {
+  .hero {
+    padding: 40px 20px;
+  }
+  .hero h2 {
+    font-size: 28px;
+  }
+  .main-area {
+    padding: 20px 16px 40px;
+  }
+}
